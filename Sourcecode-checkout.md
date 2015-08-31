@@ -7,10 +7,3 @@
 7. **Local Destination**.  You need a directory for the GIT repository.  Pick a path or leave the default location and hit next.
 8. **Select a wizard to use for importing projects**  Use the _Import existing Eclipse projects_.  All of the WG3 OSGI plugins come together.  Click next.
 9. **Import Projects**.  You'll see a big checklist of multiple projects.  Each of these is a unique OSGI plugin.  You can optionally add them all to a working set at this moment in time, such as WG3-plugins.  I'd recommend this especially if you're bringing this into a AWIIPS2 source build.  Hit finish.
-
-- Standalone running.
-
-You should now have a list of plugins showing in your Package Explorer.  To run the standalone test, open up org.wg3.gui and open up the plugin.xml.  You should see the Version, Name, Vendor information such as "WDSS2 Standalone GUI".  On the right side there is the "Testing" area with a link "Launch an Eclipse Application".  Click this link and if everything is working you will get the demo application.  After you click this once, Eclipse will add a run configuration so you can rerun using the debug and run in the toolbar at the top of the development environment.
-
-- AWIIPS2 running.
-I'll update this in a bit.  There's a couple of things I have to add in the check-in for this to work directly.
